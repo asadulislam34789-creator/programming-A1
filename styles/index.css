@@ -1,0 +1,42 @@
+body {
+    font-family: "Inter", sans-serif;
+
+}
+
+.header {
+    display: flex;
+    background-color: #ffffff;
+    width: 100vw;
+    height: 92px;
+    overflow: hidden;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    justify-content: space-between;
+    margin: auto;
+
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.header-button {
+    background-color: #469165;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-style: bold;
+    font-weight: 800;
+    text-transform: capitalize;
+    padding: 12px 16px;
+    cursor: pointer;
+}
